@@ -1,0 +1,6 @@
+# Wi-Fi station wrapper
+# Add SRCS here when source files are written.
+idf_component_register(
+    INCLUDE_DIRS "include"
+    REQUIRES esp_wifi esp_netif esp_event nvs_flash
+)

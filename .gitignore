@@ -1,0 +1,76 @@
+# ---------------------------------------------------------------
+# ESP-IDF build output and generated files
+# ---------------------------------------------------------------
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+.espressif/
+*.map
+*.elf
+*.bin
+
+# ---------------------------------------------------------------
+# Secrets and local configuration (never commit)
+# Wi-Fi credentials, MQTT credentials, certificates, device keys
+# ---------------------------------------------------------------
+secrets.h
+config_local.h
+*.local.h
+.env
+.env.*
+*.pem
+*.crt
+*.key
+*.p12
+
+# ---------------------------------------------------------------
+# Broker and dashboard local data
+# ---------------------------------------------------------------
+mosquitto/data/
+mosquitto/log/
+mosquitto/passwd
+dashboard/**/node_modules/
+dashboard/**/data/
+dashboard/**/.env
+
+# ---------------------------------------------------------------
+# Measurement captures and logs
+# ---------------------------------------------------------------
+captures/
+logs/
+*.log
+*.csv
+
+# ---------------------------------------------------------------
+# Python and Node tooling
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+
+# ---------------------------------------------------------------
+# Unit tests built on the PC
+# ---------------------------------------------------------------
+firmware/Test/unit/build/
+firmware/Test/unit/out/
+
+# ---------------------------------------------------------------
+# IDE and editor
+# ---------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*~
+
+# ---------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
